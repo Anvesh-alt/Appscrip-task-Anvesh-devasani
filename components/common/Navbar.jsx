@@ -28,13 +28,19 @@ const Navbar = () => {
           </p>
         </div>
       </div>
-      
-            <div className="pages">
+      <div className="pagesLayout width">
+          <div className="pages">
         {pages.map((item) => (
           <HeaderTitles key={item} data={item} />
         ))}
       
       </div>
+      </div>
+      <div className="horizontalLine">
+
+      </div>
+      
+          
       
     </div>
   );

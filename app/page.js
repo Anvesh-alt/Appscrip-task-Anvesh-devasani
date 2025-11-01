@@ -1,10 +1,10 @@
 import Image from "next/image";
-
+import HomePage from "@/components/ui/HomePage";
 
 export default function Home() {
   return (
-    <div>
-      <h1>Hai</h1>
+    <div className="homePage">
+     <HomePage/>
     </div>
   );
 }

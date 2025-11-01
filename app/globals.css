@@ -56,6 +56,7 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-top: 15px;
   
 }
 
@@ -85,7 +86,7 @@ a {
 .icon{
   height: 19px;
   width: 19px;
-  margin-right: 15px;
+  margin-right: 20px;
 }
 
 .iconsLayout{
@@ -94,18 +95,83 @@ a {
   
 }
 
-.pagesSection{
-  width : 90%,
-  display : flex;
+.pagesLayout{
+  display: flex;
+  justify-content: center;
   
 }
 
 .pages{
   display: flex;
-  margin-top: 25px;
-  width: 40%;
+  margin-top: 30px;
+  width: 50%;
+  justify-content: space-between;
+
+}
+
+.horizontalLine{
+  border-top: 1px solid #E5E5E5;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.homePage{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.productsHeading{
+  font-size: 60px;
+  width: 70%;
+  text-align: center;
+}
+
+.productsParagraph{
+  margin-top: 5px;
+  font-size: 22px;
+   width: 70%;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.homePageFirstSection{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+  width: 90%;
+}
+
+.firstSection{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.filterBar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
   justify-content: space-between;
 }
+
+.filterBarSection1{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+
+.horizontalLine1{
+  border-top: 1px solid #E5E5E5;
+  width: 100%;
+ 
+}
+
+
+
 
 
 
