@@ -51,7 +51,12 @@ const HomePage = ({ data }) => {
   const itemsCount = filteredData?.length || 0;
 
   return (
-    <div className="firstSection">
+    <div className="firstSection marginBottom2">
+      <div className="navigations tillTab">
+        <p className="navigationHome">HOME |</p>
+
+        <p className="navigationShop">SHOP</p>
+      </div>
       <div className="homePageFirstSection">
         <h2 className="productsHeading"> DISCOVER OUR PRODUCTS</h2>
         <p className="productsParagraph">
@@ -62,7 +67,7 @@ const HomePage = ({ data }) => {
       </div>
       <div className="width">
         <div className="horizontalLine1"></div>
-        <div className="filterBar">
+        <div className="filterBar tillTab">
           <div className="filterBarSection1">
             <div>
               <Titles data={itemsCount + " " + "ITEMS"} />
@@ -81,6 +86,44 @@ const HomePage = ({ data }) => {
               )}
             </button>
           </div>
+          <div className="recommendationWrapper">
+            <button
+              onClick={handleRecomandations}
+              className="filterText filterButton"
+            >
+              <Titles data={selectedSort} />{" "}
+              {showRecomandations ? <GoChevronUp /> : <GoChevronDown />}
+            </button>
+
+            {showRecomandations && (
+              <div className="recommendationDropdown">
+                {[
+                  "RECOMMENDED",
+                  "NEWEST FIRST",
+                  "POPULAR",
+                  "PRICE : HIGH TO LOW",
+                  "PRICE : LOW TO HIGH",
+                ].map((option) => (
+                  <div
+                    key={option}
+                    className={`dropdownItem ${
+                      selectedSort === option ? "active" : ""
+                    }`}
+                    onClick={() => {
+                      setSelectedSort(option);
+                      setShowRecomandations(false);
+                    }}
+                  >
+                    {selectedSort === option && <span>✔</span>} {option}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+        <div className="mobileFilterBar afterTab">
+          <Titles data="Titles" />
+          <p className="navigationHome">|</p>
           <div className="recommendationWrapper">
             <button
               onClick={handleRecomandations}
@@ -365,7 +408,7 @@ const HomePage = ({ data }) => {
                     <ShadeText data="Sign in or Create an account to see pricing" />
                   </div>
                   <div>
-                    <CiHeart className="icon2"/>
+                    <CiHeart className="icon2" />
                   </div>
                 </div>
               </div>

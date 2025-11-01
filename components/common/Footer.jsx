@@ -13,9 +13,11 @@ import pay3 from "../../public/pay3.png";
 import pay4 from "../../public/pay4.png";
 import pay5 from "../../public/pay5.png";
 import pay6 from "../../public/pay6.png";
+import MobileTitles from "../ui/MobileTitles";
+import MobileText from "../ui/MobileText";
+import { GoChevronDown } from "react-icons/go";
 
 const Footer = () => {
- 
   const images = [
     { value: pay1, alt: "pay" },
     { value: pay2, alt: "apple pay" },
@@ -26,7 +28,7 @@ const Footer = () => {
   ];
   return (
     <div>
-      <div className="footer">
+      <div className="footer tillTab">
         <div className="footerFirstSection width">
           <div className="footerFirstSectionLeft">
             <FooterTitles
@@ -108,18 +110,21 @@ const Footer = () => {
           </div>
           <div className="footerSubSectionRight">
             <div className="marginBottom5">
-              <FooterTitles data="Follow Us" className="marginBottom3"/>
+              <FooterTitles data="Follow Us" className="marginBottom3" />
               <div className="iconsSection">
                 <p className="iconCircle">
                   <PiLinkedinLogoFill />
                 </p>
-                <p className="iconCircle"> 
-                  <PiInstagramLogoFill/>
+                <p className="iconCircle">
+                  <PiInstagramLogoFill />
                 </p>
               </div>
             </div>
             <div>
-              <FooterTitles data="mettā muse Accepts" className="marginBottom3"/>
+              <FooterTitles
+                data="mettā muse Accepts"
+                className="marginBottom3"
+              />
               {images?.map((img, index) => (
                 <Image
                   key={index}
@@ -133,11 +138,68 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <p className="copyRight">Copyright © 2023 mettamuse. All rights reserved.</p>
+        <p className="copyRight">
+          Copyright © 2023 mettamuse. All rights reserved.
+        </p>
       </div>
-      {/* <div className='mobile'>
-
-      </div> */}
+      <div className="mobileFooter afterTab">
+        <div className="width marginTop">
+          <MobileTitles data="Be the first to know" className="marginBottom2" />
+          <MobileText data="Lorem Ipsum is simply dummy text of the printing and typesetting industry. this is simply dummy text." className="marginBottom2"/>
+          <div className="mobileInputSection">
+            <input
+              type="text"
+              className="mobileInput"
+              placeholder="Enter your e-mail..."
+            />
+            <button className="mobileButton">SUBSCRIBE</button>
+          </div>
+          <div className="horizontalLine4"></div>
+          <MobileTitles data="Call Us" className="marginBottom2"/>
+          <div className="mobileMailSection">
+            <MobileText data="+44 221 133 5360" />
+            <MdSquare className="iconRotate" />
+            <MobileText data="customercare@mettamuse.com" />
+          </div>
+          <div className="horizontalLine4"></div>
+          <MobileTitles data="CURRENCY"  className="marginBottom2"/>
+          <div className="marginBottom2 footerIconSection">
+            <Image src={uslogo} height={24} width={24} alt="US LOGO" />
+            <MdSquare className="iconRotate" />
+            <p className="USDtext">USD</p>
+          </div>
+          <div className="horizontalLine4"></div>
+          <div className="footerSection">
+            <MobileTitles data="mettā muse" />
+            <GoChevronDown />
+          </div>
+          <div className="horizontalLine4"></div>
+          <div className="footerSection">
+            <MobileTitles data="Quick Links" />
+            <GoChevronDown />
+          </div>
+          <div className="horizontalLine4"></div>
+          <div className="footerSection">
+            <MobileTitles data="Follow Us" />
+            <GoChevronDown />
+          </div>
+          <div className="horizontalLine4"></div>
+          <div>
+            <MobileTitles data="mettā muse Accepts" className="marginBottom3" />
+            {images?.map((img, index) => (
+              <Image
+                key={index}
+                src={img?.value}
+                alt={img?.alt}
+                height={30}
+                width={50}
+                className="payImage"
+              />
+            ))}
+          </div>
+          <div className="horizontalLine4"></div>
+        </div>
+      </div>
     </div>
   );
 };

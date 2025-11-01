@@ -7,20 +7,28 @@ import { TbShoppingBagMinus } from "react-icons/tb";
 import { HiOutlineUser } from "react-icons/hi2";
 import { GoChevronDown } from "react-icons/go";
 import HeaderTitles from "../ui/HeaderTitles";
+import { MdOutlineMenu } from "react-icons/md";
 
 const Navbar = () => {
   const pages = ["SHOP", "SKILLS", "STORIES", "ABOUT", "CONTACT US"];
   return (
     <div className="navbar">
       <div className="navbarLayout width">
-        <Image src={logo} height={36} width={36} alt="appscrip" />
+        <div >
+
+        </div>
+        <div className="menuBarSection">
+          <MdOutlineMenu className="menuBar" />
+          <Image src={logo} height={36} width={36} alt="appscrip" />
+        </div>
+
         <h1 className="heading">LOGO</h1>
         <div className="iconsLayout">
           <CiSearch className="icon" />
           <CiHeart className="icon" />
           <TbShoppingBagMinus className="icon" />
-          <HiOutlineUser className="icon" />
-          <p className="eng">
+          <HiOutlineUser className="icon tillTab" />
+          <p className="eng tillTab">
             ENG{" "}
             <span>
               <GoChevronDown />
@@ -28,7 +36,7 @@ const Navbar = () => {
           </p>
         </div>
       </div>
-      <div className="pagesLayout width">
+      <div className="pagesLayout width tillTab">
         <div className="pages">
           {pages.map((item) => (
             <HeaderTitles key={item} data={item} />

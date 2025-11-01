@@ -563,6 +563,221 @@ a {
 }
 
 
+/* Show on mobile & tablet */
+.menuBar {
+  display: flex;
+  margin-right: 8px;
+  height: 36px;
+  width: 36px;
+}
+
+/* Hide on screens larger than 768px */
+@media (min-width: 769px) {
+  .menuBar {
+    display: none;
+  }
+}
+
+.menuBarSection{
+  display: flex;
+  align-items: center;
+}
+
+.tillTab{
+  display: none;
+}
+
+
+@media (min-width: 769px) {
+  .tillTab {
+    display: flex;
+  }
+}
+
+
+.navigations{
+  display: flex;
+  gap: 10px;
+  align-self: start;
+  padding-left: 35px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  align-items: center;
+  
+}
+@media (min-width: 769px) {
+  .navigations {
+    display: none;
+  }
+}
+
+.navigationShop{
+  font-size: 12px;
+  color: #0a0a0a;
+}
+.navigationHome{
+  font-size: 12px;
+  color: #e5e5e5;
+}
+
+.mobileFilterBar{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.afterTab {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .afterTab {
+    display: flex;
+  }
+}
+
+.mobileTitle{
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.mobileText{
+  font-size: 14px;
+  
+}
+
+.mobileFooter{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+.mobileInputSection{
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.mobileInput{
+  width: 226px;
+  padding-left: 15px;
+  padding-right: 15px;
+  height: 47px;
+
+}
+
+.mobileButton{
+  background-color: #0a0a0a;
+  color: #ffffff;
+  border-color:  #e5e5e5;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 9px;
+}
+
+.mobileMailSection{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.footerSection{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.marginTop{
+  margin-top: 30px;
+}
+
+
+
+.horizontalLine4 {
+  border-top: 1px solid #e5e5e5;
+  
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.afterTab {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .afterTab {
+    display: flex;
+  }
+}
+
+
+
+
+
+
+
+
 
 
 
