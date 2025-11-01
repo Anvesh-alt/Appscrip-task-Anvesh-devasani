@@ -8,15 +8,29 @@ import { HiOutlineUser } from "react-icons/hi2";
 import { GoChevronDown } from "react-icons/go";
 import HeaderTitles from "../ui/HeaderTitles";
 import { MdOutlineMenu } from "react-icons/md";
+import element from "../../public/element.png";
 
 const Navbar = () => {
   const pages = ["SHOP", "SKILLS", "STORIES", "ABOUT", "CONTACT US"];
   return (
     <div className="navbar">
-      <div className="navbarLayout width">
-        <div >
-
+      <div className="headerTop">
+        <div className="headerTopSection">
+          <div className="displayTop">
+            <Image src={element} width={16} height={16} alt="element" />
+            <p className="topSectionText">Lorem ipsum dolor</p>
+          </div>
+          <div className="displayTop tillTab">
+            <Image src={element} width={16} height={16} alt="element" />
+            <p className="topSectionText">Lorem ipsum dolor</p>
+          </div>
+          <div className="displayTop tillTab">
+            <Image src={element} width={16} height={16} alt="element" />
+            <p className="topSectionText">Lorem ipsum dolor</p>
+          </div>
         </div>
+      </div>
+      <div className="navbarLayout width">
         <div className="menuBarSection">
           <MdOutlineMenu className="menuBar" />
           <Image src={logo} height={36} width={36} alt="appscrip" />

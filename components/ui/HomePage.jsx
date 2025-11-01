@@ -122,7 +122,7 @@ const HomePage = ({ data }) => {
           </div>
         </div>
         <div className="mobileFilterBar afterTab">
-          <Titles data="Titles" />
+          <Titles data="FILTER" />
           <p className="navigationHome">|</p>
           <div className="recommendationWrapper">
             <button
