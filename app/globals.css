@@ -40,3 +40,73 @@ a {
     color-scheme: dark;
   }
 }
+
+
+.headerTitles{
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.titles{
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.navbarLayout{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.heading{
+  font-size: 36px;
+  font-weight:800;
+
+}
+
+.navbar{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.width{
+  width: 90%;
+}
+
+.eng{
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.icon{
+  height: 19px;
+  width: 19px;
+  margin-right: 15px;
+}
+
+.iconsLayout{
+  display: flex;
+  flex-direction: row;
+  
+}
+
+.pagesSection{
+  width : 90%,
+  display : flex;
+  
+}
+
+.pages{
+  display: flex;
+  margin-top: 25px;
+  width: 40%;
+  justify-content: space-between;
+}
+
+
+
+
