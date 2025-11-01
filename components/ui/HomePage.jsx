@@ -6,6 +6,9 @@ import { GoChevronRight } from "react-icons/go";
 import { GoChevronUp } from "react-icons/go";
 import { GoChevronDown } from "react-icons/go";
 import Image from "next/image";
+import ShadeText from "./ShadeText";
+import CardTitle from "./CardTitle";
+import { CiHeart } from "react-icons/ci";
 
 const HomePage = ({ data }) => {
   console.log("hcgdsgfhsd", data);
@@ -14,6 +17,7 @@ const HomePage = ({ data }) => {
 
   const [showRecomandations, setShowRecomandations] = useState(false);
   const [search, setSearch] = useState("");
+  const [selectedSort, setSelectedSort] = useState("RECOMMENDED");
 
   const filteredData = useMemo(() => {
     return data?.filter((item) =>
@@ -77,14 +81,39 @@ const HomePage = ({ data }) => {
               )}
             </button>
           </div>
-          <div>
+          <div className="recommendationWrapper">
             <button
               onClick={handleRecomandations}
               className="filterText filterButton"
             >
-              <Titles data={"RECOMMENDED"} />{" "}
+              <Titles data={selectedSort} />{" "}
               {showRecomandations ? <GoChevronUp /> : <GoChevronDown />}
             </button>
+
+            {showRecomandations && (
+              <div className="recommendationDropdown">
+                {[
+                  "RECOMMENDED",
+                  "NEWEST FIRST",
+                  "POPULAR",
+                  "PRICE : HIGH TO LOW",
+                  "PRICE : LOW TO HIGH",
+                ].map((option) => (
+                  <div
+                    key={option}
+                    className={`dropdownItem ${
+                      selectedSort === option ? "active" : ""
+                    }`}
+                    onClick={() => {
+                      setSelectedSort(option);
+                      setShowRecomandations(false);
+                    }}
+                  >
+                    {selectedSort === option && <span>✔</span>} {option}
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </div>
         <div className="horizontalLine2"></div>
@@ -330,7 +359,15 @@ const HomePage = ({ data }) => {
                   height={100}
                   unoptimized
                 />
-                <h4>{item.title}</h4>
+                <div className="cradTitleSection">
+                  <div>
+                    <CardTitle data={item.title} />
+                    <ShadeText data="Sign in or Create an account to see pricing" />
+                  </div>
+                  <div>
+                    <CiHeart className="icon2"/>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
