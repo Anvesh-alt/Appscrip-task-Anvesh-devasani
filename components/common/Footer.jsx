@@ -65,7 +65,7 @@ const Footer = () => {
             </p>
           </div>
         </div>
-        <div className="horizontalLine2"></div>
+        <div className="horizontalLine3"></div>
         <div className="footerSecondSection width">
           <div className="footerSubSectionLeft">
             <div>
@@ -107,19 +107,19 @@ const Footer = () => {
             </div>
           </div>
           <div className="footerSubSectionRight">
-            <div>
-              <FooterTitles data="Follow Us" />
-              <div>
-                <p>
+            <div className="marginBottom5">
+              <FooterTitles data="Follow Us" className="marginBottom3"/>
+              <div className="iconsSection">
+                <p className="iconCircle">
                   <PiLinkedinLogoFill />
                 </p>
-                <p>
-                  <PiInstagramLogoFill />
+                <p className="iconCircle"> 
+                  <PiInstagramLogoFill/>
                 </p>
               </div>
             </div>
             <div>
-              <FooterTitles data="mettā muse Accepts" />
+              <FooterTitles data="mettā muse Accepts" className="marginBottom3"/>
               {images?.map((img, index) => (
                 <Image
                   key={index}
@@ -127,11 +127,13 @@ const Footer = () => {
                   alt={img?.alt}
                   height={35}
                   width={56}
+                  className="payImage"
                 />
               ))}
             </div>
           </div>
         </div>
+        <p className="copyRight">Copyright © 2023 mettamuse. All rights reserved.</p>
       </div>
       {/* <div className='mobile'>
 

@@ -487,9 +487,9 @@ a {
   padding-top: 10px;
   padding-bottom: 10px;
   background-color: #0a0a0a;
-  padding-left: 5px;
-  padding-right: 5px;
-  border-color:  #888792;;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-color:  #888792;
 }
 
 .footerSecondSection{
@@ -501,7 +501,8 @@ a {
 .footerSubSectionLeft{
   width: 65%;
   display: flex;
-  flex-direction: row
+  flex-direction: row;
+  justify-content: space-between;
   
 }
 
@@ -509,8 +510,59 @@ a {
   width: 45%;
   display: flex;
   flex-direction: column;
+  margin-left: 190px;
  
 }
+
+.iconsSection{
+  display: flex;
+  gap: 20px;
+
+  background-color: black;
+  
+
+}
+
+.iconCircle {
+ height: 32px;
+ width: 32px;
+  border: 2px solid white;
+  border-radius: 15px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.iconsSection p{
+  /* border: #888792; */
+  border-radius: 9px;
+  border-color: #888792;  
+}
+
+.marginBottom5{
+  margin-bottom: 50px;
+}
+
+.payImage{
+  margin-right: 12px;
+}
+
+.copyRight{
+  text-align: center;
+  font-size: 14px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.horizontalLine3 {
+  border-top: 1px solid #e5e5e5;
+  width: 90%;
+  margin-top: 20px;
+}
+
+
 
 
 
