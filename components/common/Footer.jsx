@@ -197,7 +197,9 @@ const Footer = () => {
               />
             ))}
           </div>
-          <div className="horizontalLine4"></div>
+             <p className="copyRight">
+          Copyright © 2023 mettamuse. All rights reserved.
+        </p>
         </div>
       </div>
     </div>
